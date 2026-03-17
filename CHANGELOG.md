@@ -1,5 +1,35 @@
 # Changelog
 
+## [2026.3.10](https://github.com/jdx/mise/compare/v2026.3.9..v2026.3.10) - 2026-03-17
+
+### 📚 Documentation
+
+- switch body font to DM Sans and darken dark mode background by @jdx in [6e3ad34](https://github.com/jdx/mise/commit/6e3ad3436369f144943da8166e330514ba4c6240)
+- use Cormorant Garamond for headers and Roc Grotesk for body text by @jdx in [010812a](https://github.com/jdx/mise/commit/010812ac19e14101c9225221da534fd83a4e0060)
+
+### 📦 Registry
+
+- add viteplus (npm:vite-plus) by @risu729 in [#8594](https://github.com/jdx/mise/pull/8594)
+
+### 📦 Aqua Registry Updates
+
+#### New Packages (5)
+
+- [`acsandmann/rift`](https://github.com/acsandmann/rift)
+- [`alltuner/mise-completions-sync`](https://github.com/alltuner/mise-completions-sync)
+- [`berbicanes/apiark`](https://github.com/berbicanes/apiark)
+- [`gitlab.com/graphviz/graphviz`](https://github.com/gitlab.com/graphviz/graphviz)
+- [`jorgelbg/pinentry-touchid`](https://github.com/jorgelbg/pinentry-touchid)
+
+#### Updated Packages (6)
+
+- [`aquaproj/registry-tool`](https://github.com/aquaproj/registry-tool)
+- [`go-swagger/go-swagger`](https://github.com/go-swagger/go-swagger)
+- [`gopinath-langote/1build`](https://github.com/gopinath-langote/1build)
+- [`sassman/t-rec-rs`](https://github.com/sassman/t-rec-rs)
+- [`sharkdp/fd`](https://github.com/sharkdp/fd)
+- [`temporalio/cli`](https://github.com/temporalio/cli)
+
 ## [2026.3.9](https://github.com/jdx/mise/compare/v2026.3.8..v2026.3.9) - 2026-03-13
 
 ### 🚀 Features
